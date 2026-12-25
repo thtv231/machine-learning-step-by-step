@@ -1,0 +1,10 @@
+jupyterlab
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn==1.10.0
+mlxtend
+nltk
+xgboost
+skops

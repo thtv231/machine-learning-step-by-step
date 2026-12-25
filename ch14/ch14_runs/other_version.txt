@@ -1,0 +1,4 @@
+saved with scikit-learn 1.10.0, loaded with 1.8.0
+ridge: 11 warnings, price 116605
+forest: 10 warnings, TypeError: __cinit__() takes exactly 3 positional arguments (4 given)
+first warning: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.10.0 when using version 1.8.0
